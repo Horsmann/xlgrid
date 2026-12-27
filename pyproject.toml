@@ -18,6 +18,9 @@ xlgrid = "xlgrid.__main__:main"
 requires = ["uv_build>=0.13.15,<0.14.0"]
 build-backend = "uv_build"
 
+[tool.uv.build-backend]
+source-exclude = ["**/.agents/**", "**/tests/**", "**/test_*.py", "**/*_test.py"]
+
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
