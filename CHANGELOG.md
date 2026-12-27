@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — First core release
+## 0.1.0 — First core release [2026-12-27]
 
 xlgrid can create, read and edit Excel `.xlsx` workbooks in memory on Python
 3.11 or later. Each worksheet stores values, formulas and styles separately,
